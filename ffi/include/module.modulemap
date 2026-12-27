@@ -1,0 +1,5 @@
+module CMega {
+    header "mega.h"
+    link "mega"
+    export *
+}
