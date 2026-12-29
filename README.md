@@ -89,8 +89,6 @@ The core's own tests cover stepping and going back, states, breakpoints, DMA, ca
 - **Whole console**: 65 of 72 moments in AYTHER Homebrew's test ROM match its reference pictures (`AYTHER`). The other seven differ, as far as we can tell because they were caught mid-load, where a fraction of a frame shows; the test names them and allows for them.
 - **Homebrew**: 35 free ROMs, mostly SGDK's samples, start and show what we'd expect by eye, but for SGDK's Bad Apple (below). SGDK's flash save sample finds no flash memory, which isn't emulated.
 
-No commercial games have been tried yet, and neither the picture nor the sound has been compared with a real console's.
-
 ## What it doesn't do yet
 
 - The SVP chip (Virtua Racing), the 32X and the Mega-CD.
