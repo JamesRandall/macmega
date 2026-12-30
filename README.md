@@ -104,3 +104,11 @@ The core's own tests cover stepping and going back, states, breakpoints, DMA, ca
 To the authors of [SingleStepTests](https://github.com/SingleStepTests), of ZEXALL, and of [Nuked OPN2](https://github.com/nukeykt/Nuked-OPN2), which the FM sound was checked against; and to AYTHER Homebrew and [SGDK](https://github.com/Stephane-D/SGDK) for ROMs to test with. Licences are in `Licences/`.
 
 MacMega is free under the GPL, version 3 or later. Mega Drive and Genesis are trademarks of Sega, which has nothing to do with this.
+
+## Licensing
+
+This project is publicly distributed under the GNU General Public License, version 3 or later.
+
+James Randall, as copyright holder, retains the right to distribute and license his original code under alternative terms, including incorporation into proprietary commercial products published under the Playable Things brand.
+
+Third-party components remain subject to their respective licences. This statement does not alter the rights granted to recipients under the GNU General Public License.
