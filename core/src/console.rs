@@ -50,7 +50,7 @@ pub struct Console {
     pub region: Region,
 }
 
-const MAGIC: &[u8; 8] = b"MACMEGA\x01";
+const MAGIC: &[u8; 8] = b"MACMEGA\x02";
 
 impl Console {
     pub fn new(cart: Arc<Cart>, region: Region) -> Result<Console, String> {
