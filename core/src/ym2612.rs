@@ -2,6 +2,9 @@
 //! play samples instead. It works out one sample at a time, and gets the same
 //! ones as Nuked OPN2, which was made from photographs of the chip itself
 //! and is what the orders and delays in here were learnt from.
+//!
+//! Based in part on Nuked OPN2, Copyright (C) 2017-2022 Alexey Khokholov (Nuke.YKT), LGPL 2.1 or
+//! later. Rewritten in Rust and changed, December 2026. See Licences/Nuked OPN2.txt.
 
 use crate::sync_fields;
 use std::sync::OnceLock;
