@@ -12,6 +12,11 @@ const bundleID = "com.accidentalfish.macmega";
 function findServer() {
   const set = vscode.workspace.getConfiguration("macmega").get("server");
   if (set) return Promise.resolve(set);
+  if (process.platform === "linux") {
+    const places = [path.join(process.env.HOME || "", ".local/bin"), ...(process.env.PATH || "").split(path.delimiter), "/usr/bin"];
+    const found = places.map((p) => path.join(p, "macmega-mcp")).find((p) => fs.existsSync(p));
+    return found ? Promise.resolve(found) : Promise.reject(new Error("MacMega isn't installed. Install it, or set the server setting to where macmega-mcp is."));
+  }
   return new Promise((resolve, reject) => {
     execFile("mdfind", [`kMDItemCFBundleIdentifier == "${bundleID}"`], (error, out) => {
       const apps = ["/Applications/MacMega.app", ...(out || "").split("\n").filter(Boolean)];

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=MacMega
+GenericName=Mega Drive Emulator
+Comment=The Mega Drive, or Genesis: games, a library and a debugger
+Exec=@EXEC@ %U
+Icon=com.accidentalfish.MacMega
+Terminal=false
+StartupNotify=true
+Categories=Game;Emulator;
+Keywords=Mega Drive;Genesis;Emulator;68000;Console;
+MimeType=application/x-genesis-rom;application/x-macmega-state;

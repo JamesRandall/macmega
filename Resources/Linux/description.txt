@@ -1,0 +1,5 @@
+Description: Mega Drive and Genesis emulator
+ MacMega emulates the Mega Drive, or the Genesis: Japanese, American or
+ European. It has a game library, save states and rewind, a debugger that
+ steps backwards, windows that look inside the hardware, and an MCP server
+ for AI agents (macmega-mcp).

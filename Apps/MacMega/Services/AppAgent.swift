@@ -1,7 +1,7 @@
 import Foundation
 import MegaAgent
 import MegaKit
-import SwiftUI
+import Observation
 
 /// What agents have done here.
 @MainActor @Observable

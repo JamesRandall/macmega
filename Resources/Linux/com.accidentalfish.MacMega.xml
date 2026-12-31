@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The files MacMega opens, for the desktop's file manager. (The ROMs' type is the desktop's own already, for .gen and .smd. A .md is Markdown and a .bin is anything, so those are left alone.) -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-macmega-state">
+    <comment>MacMega save state</comment>
+    <generic-icon name="application-x-generic"/>
+    <glob pattern="*.macmegastate"/>
+  </mime-type>
+</mime-info>
